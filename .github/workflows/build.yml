@@ -28,7 +28,7 @@ jobs:
         run: |
           ls -l 
           cd api
-          pytest
+          python -m pytest
 
   docker:
     runs-on: ubuntu-latest
